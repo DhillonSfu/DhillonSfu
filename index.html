@@ -83,16 +83,18 @@ footer{border-top:1px solid #c8d2ca;margin-top:20px}
 </article>
 
 <article id="phishing">
-  <small>Python · scikit-learn</small>
-  <h3>Phishing detection</h3>
+  <small>Python · scikit-learn · pandas · GitHub Actions</small>
+  <h3>LLM phishing detection</h3>
   <strong>Can a filter tell phishing from writing style?</strong>
-  <p>Our first training set paired human writing with legitimate mail and AI writing with phishing. The filter learned the wrong lesson and flagged almost every legitimate email that AI had helped write.</p>
+  <p>Not if the training data lets it cheat. When all legitimate email was human-written and all phishing was AI-written, the filter flagged almost every legitimate AI-written email. A balanced mix of the same size fixed most of that.</p>
   <figure>
-    <figcaption>False alarms on legitimate AI-written mail</figcaption>
-    Original training set · 99.5%<div class="bar before" style="width:99.5%"></div>
-    Balanced training set · 6.5%<div class="bar" style="width:6.5%"></div>
+    <figcaption>False alarms on legitimate AI-written email</figcaption>
+    Confounded training · 99.5%<div class="bar before" style="width:99.5%"></div>
+    Balanced training · 6.5%<div class="bar" style="width:6.5%"></div>
   </figure>
-  <p>Ahmed Mohamad and I rebalanced the training data at the same size and measured errors by sender type as well as overall. Results are for logistic regression on the Greco benchmark.</p>
+  <p>We also tested whether a detector of AI writing works on a language model it never saw. F1 fell from 0.953 to 0.835, and resetting the threshold with 25 labelled emails per class brought it back to 0.903, with more false alarms.</p>
+  <p>Ahmed Mohamad and I did this research together for a course, using two public datasets and logistic regression. I later rebuilt the code with tests, and it reproduces all 144 results checked against our report.</p>
+  <div class="links"><a href="https://dhillonsfu.github.io/llm-phishing-detection/">Explore the results ↗</a><a href="https://github.com/DhillonSfu/llm-phishing-detection">Code and case study ↗</a></div>
 </article>
 
 <article id="pneumonet">
