@@ -96,11 +96,13 @@ footer{border-top:1px solid #c8d2ca;margin-top:20px}
 </article>
 
 <article id="pneumonet">
-  <small>Keras · Flask · TypeScript</small>
+  <small>TensorFlow/Keras · Flask · TypeScript</small>
   <h3>PneumoNet</h3>
-  <strong>Chest X-ray classification, from model to browser</strong>
-  <p>In a team of four, I worked on two image classifiers, a CNN built from scratch and a fine-tuned ResNet50, trained on about 5,860 chest X-rays.</p>
-  <p>A Flask API serves the predictions to a TypeScript interface. I also helped build the dashboard that compares missed cases and false alarms. This was a course project with no clinical validation.</p>
+  <strong>Did ResNet50 beat a simple CNN on chest X-rays?</strong>
+  <p>No. On 624 test images, a CNN trained from scratch scored 89.6% and a fine-tuned ResNet50 scored 89.4%. Both caught over 95% of pneumonia cases, but wrongly flagged more than one in five normal X-rays.</p>
+  <img src="https://raw.githubusercontent.com/DhillonSfu/pneumonet/main/assets/screenshots/results.png" alt="PneumoNet dashboard comparing accuracy, recall, specificity and precision, with both confusion matrices" loading="lazy" style="width:100%;height:auto;border:1px solid #d8dfdb;border-radius:6px;margin-bottom:16px">
+  <p>In a team of four, I worked on both models and shared the evaluation dashboard. I later rebuilt the app with input checks, Grad-CAM heatmaps, automated tests and CI. This is a course project with no clinical validation.</p>
+  <div class="links"><a href="https://github.com/DhillonSfu/pneumonet">View the code ↗</a></div>
 </article>
 
 <article id="football">
