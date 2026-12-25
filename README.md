@@ -1,23 +1,26 @@
 # Parmvir Singh Dhillon
 
-**Software engineering & machine learning** · Simon Fraser University · British Columbia, Canada
+**New grad software developer** · Computing Science, Simon Fraser University · British Columbia, Canada
 
-I build web applications and measure how changes to data and code affect performance. I’m open to new grad roles across Canada.
+I build web apps and machine learning projects in Python, JavaScript and TypeScript. I'm finishing my BSc in December 2026 with a mathematics minor, and I'm looking for a developer, data or ML role anywhere in Canada or remote.
 
-[**Portfolio**](https://dhillonsfu.github.io/DhillonSfu/) · [Résumé](https://dhillonsfu.github.io/DhillonSfu/resume.html) · [Email](mailto:psd16@sfu.ca)
+[**Portfolio**](https://dhillonsfu.github.io/DhillonSfu/) · [**Résumé**](https://dhillonsfu.github.io/DhillonSfu/resume.html) · [**Email**](mailto:psd16@sfu.ca)
 
 ## Selected projects
 
 | Project | What I worked on |
 | :--- | :--- |
-| [**FitPalette**](https://github.com/CMPT-276-SUMMER-2025/final-project-7-hills) | Front-end development and UI design for a team app that turns outfit photos into colour palettes and styling suggestions. [View project](https://dhillonsfu.github.io/DhillonSfu/#fitpalette) |
-| [**Phishing detection**](https://dhillonsfu.github.io/DhillonSfu/#phishing) | Our team found that balancing authorship and intent cut false alarms on legitimate AI-written emails from **99.5% to 6.5%** on the Greco benchmark. |
-| [**Matrix multiplication**](https://dhillonsfu.github.io/DhillonSfu/#matrix) | I benchmarked three C++ implementations. Changing loop order produced a **25.3× speedup** at 1024 × 1024 with GCC -O3. [Compare runtimes](https://dhillonsfu.github.io/DhillonSfu/#matrix) |
-| [**QuoteDesk**](https://dhillonsfu.github.io/DhillonSfu/#quotes) | I’m building a Python prototype that turns supply requests into draft quotes and flags conflicting product details for review. |
-| [**PneumoNet**](https://dhillonsfu.github.io/DhillonSfu/#pneumonet) | I worked on two chest X-ray classifiers and helped build a model comparison dashboard for our academic prototype. |
-| [**Football prediction**](https://dhillonsfu.github.io/DhillonSfu/#football) | Our team compared classifiers across 112,305 matches. Reducing the input from 35 features to 15 cut logistic regression training time by **57.6%** with similar accuracy. |
+| **FitPalette**<br>[Live demo](https://final-project-7-hills.onrender.com) · [Code](https://github.com/CMPT-276-SUMMER-2025/final-project-7-hills) | Built the results page for a team web app that scores the colours in an outfit photo. JavaScript, HTML and CSS on a Node.js and Express backend. |
+| [**NeuroScan**](https://dhillonsfu.github.io/DhillonSfu/#neuroscan) | Worked on the web interface for a brain CT classifier. Our team raised mean validation ROC-AUC from **0.831 to 0.897** by moving from a baseline CNN to ResNet18. |
+| [**Phishing detection**](https://dhillonsfu.github.io/DhillonSfu/#phishing) | Tested whether phishing filters hold up on AI-written email. Balancing the training data cut false alarms on legitimate messages from **99.5% to 6.5%**. |
+| [**PneumoNet**](https://dhillonsfu.github.io/DhillonSfu/#pneumonet) | Trained two chest X-ray classifiers and connected them to a Flask API and a TypeScript interface, in a team of four. |
+| [**Football prediction**](https://dhillonsfu.github.io/DhillonSfu/#football) | Compared classifiers on 112,305 matches with a team of three. Using 15 of 35 features cut training time by **57.6%** with almost no change in accuracy. |
 
-**Languages** · Python, C++, JavaScript, TypeScript, SQL  
-**Tools** · Git, Linux, Flask, Keras, PostgreSQL, Docker
+[See all projects](https://dhillonsfu.github.io/DhillonSfu/#projects)
 
-[Portfolio source](https://github.com/DhillonSfu/DhillonSfu/blob/main/index.html) · [Food rescue logistics project](https://dhillonsfu.github.io/DhillonSfu/#foodstash)
+## Skills
+
+**Languages:** Python, JavaScript, TypeScript, C++, Java, SQL, HTML/CSS  
+**Web:** Flask, Node.js, REST APIs, Vite, PostgreSQL  
+**Data and ML:** PyTorch, TensorFlow/Keras, scikit-learn, pandas, NumPy, OpenCV  
+**Tools:** Git, GitHub Actions, Docker, Linux
