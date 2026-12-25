@@ -1,25 +1,144 @@
 <!doctype html>
-<html lang="en-CA"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Parmvir Singh Dhillon | Software engineering and machine learning</title>
-<meta name="description" content="Selected work by Parmvir Singh Dhillon, from C++ performance benchmarks to phishing detection and web applications.">
-<style>*{box-sizing:border-box}body{margin:0;background:#faf9f5;color:#152e32;font:17px/1.6 system-ui,sans-serif}main,nav,footer{width:min(1100px,89%);margin:auto}nav,footer,.row{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}nav,footer{padding:24px 0;font-size:15px}nav{border-bottom:1px solid #c8d2ca}a{color:#00665c;text-underline-offset:4px;font-weight:600}a:hover{color:#a33e1b}header{padding:clamp(45px,7vw,88px) 0;display:grid;grid-template-columns:1fr 240px;gap:5%;align-items:center}header img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:120px 120px 5px 5px}h1,h2,h3,p{margin:0 0 16px}h1,h2{font:normal clamp(44px,6.4vw,84px)/1.03 Georgia,serif;letter-spacing:-.045em}h2{font-size:44px}h3{font-size:26px;line-height:1.2;letter-spacing:-.035em}header p{max-width:55ch;font-size:19px}small,label{color:#04655b;font:600 13px/1.5 monospace;letter-spacing:.04em}small{display:block;margin-bottom:18px}.cta{display:inline-block;margin:10px 16px 0 0;background:#12554d;padding:11px 20px;color:white;text-decoration:none;border-radius:6px}.cta:hover{background:#163436;color:white}#projects{border-top:1px solid #c8d2ca;padding:36px 0 20px}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}article{background:white;border:1px solid #d8dfdb;border-radius:12px;padding:clamp(20px,3vw,36px);scroll-margin:24px}article:target{outline:3px solid #158475}article p{font-size:16px;color:#344e51}article strong{display:block;font-weight:600;margin-bottom:8px}summary{cursor:pointer;color:#00665c;font-weight:600;margin:12px 0}select{padding:6px;background:white;color:#173936;border:1px solid #a7bdb6;border-radius:4px}figure{margin:20px 0 0;padding:16px;background:#eff5f1;border-radius:6px;font-size:14px}figcaption{margin-bottom:10px;font-weight:650}.bar{height:9px;background:#0c7568;min-width:2px;border-radius:2px;margin:4px 0 10px}figcaption + .bar{background:#b95428}aside{padding:36px 0}footer{border-top:1px solid #c8d2ca;margin-top:20px}@media(max-width:760px){header,.grid{grid-template-columns:1fr}header img{display:none}nav,.row{gap:12px}header p{font-size:17px}h2{font-size:36px}}</style></head>
-<body><nav aria-label="Main"><b>Parmvir Dhillon</b><div class="row"><a href="#projects">Projects</a><a href="resume.html">Résumé</a><a href="https://github.com/DhillonSfu">GitHub ↗</a></div></nav>
-<main><header><div><small>BRITISH COLUMBIA · CANADA</small><h1>Parmvir Singh<br>Dhillon</h1><p>I build web applications and test how software behaves when the data changes. I studied Computing Science at Simon Fraser University and am looking for a new grad role in software engineering or machine learning.</p><a class="cta" href="mailto:psd16@sfu.ca">Get in touch</a><a href="#projects">View projects ↓</a></div><img src="images/parmvirphoto.jpg" alt="Parmvir Dhillon"></header>
-<section id="projects"><h2>Selected work</h2><div class="grid">
-<article id="phishing"><small>01 / Python · Machine learning</small><h3>Phishing detection</h3><strong>Can a filter tell phishing from writing style?</strong><p>Our first training setup paired human writing with legitimate mail and machine writing with phishing. On the Greco benchmark, logistic regression flagged 99.5% of legitimate machine-written email.</p><figure><figcaption>False alarms on legitimate AI-written mail</figcaption>Original training set · 99.5%<div class="bar" style="width:99.5%"></div>Balanced training set · 6.5%<div class="bar" style="width:6.5%"></div></figure><p>Ahmed Mohamad and I compared equal-sized training sets. When we balanced authorship and intent, the false-positive rate on that same type of email fell to 6.5%. That difference shows why we measured errors by sender type as well as overall F1.</p></article>
-<article id="matrix"><small>02 / C++ · GCC · Linux</small><h3>Matrix multiplication</h3><strong>Same arithmetic, different memory access</strong><p>I compared three ways of multiplying square matrices. Switching the inner loop from k to j lets the CPU read adjacent values in each row. At 1024 × 1024 with -O3, this cut the median time from 5,012 ms to 198 ms.</p><figure><figcaption>Median runtime · lower is better</figcaption><div class="row"><label>Size <select id="size"><option >128</option><option >256</option><option >512</option><option >1000</option><option selected>1024</option></select></label><label>GCC <select id="opt"><option>-O2</option><option selected>-O3</option></select></label></div><p></p><div id="bars" aria-live="polite"><div class="row"><span>i-j-k</span><b>5011.830 ms</b></div><div class="bar" style="width:100%"></div><div class="row"><span>i-k-j</span><b>198.204 ms</b></div><div class="bar" style="width:3.954723125086047%"></div><div class="row"><span>32 × 32 tiles</span><b>223.247 ms</b></div><div class="bar" style="width:4.454400887500174%"></div></div>Intel Xeon Platinum 8573C · GCC 14.2</figure><p>I rotated the test order, checked results against a reference calculation and timed nine runs per configuration. The tiled version won at size 1000 with -O3 but lost at 1024. The best choice depended on the input size.</p></article>
-<article id="fitpalette"><small>03 / JavaScript · HTML · CSS</small><h3>FitPalette</h3><strong>From clothing photos to a colour palette</strong><p>I worked on front-end development and UI design for a team app that helps people compare colours in an outfit. Users can upload a complete outfit or individual garments.</p><p>The interface shows a colour harmony score, a warm-to-cool scale and swatches with copyable hex codes. A Node.js and Express backend handles image processing and suggestions.</p><a href="https://github.com/CMPT-276-SUMMER-2025/final-project-7-hills">Explore the team repository ↗</a></article>
-<article id="quotes"><small>04 / Python · Product prototype</small><h3>QuoteDesk</h3><strong>When should a quote need a second look?</strong><p>I’m building a prototype that turns written supply requests into draft quotes. It separates the requested quantity, unit and part number so a reviewer can check each decision.</p><p>One test case asks for four boxes of grade 5 bolts using a grade 8 part number. The expected behaviour is to leave the product unselected. A second case checks that a repeated request cannot create a duplicate quote.</p></article>
-<article id="pneumonet"><small>05 / Keras · Flask · TypeScript</small><h3>PneumoNet</h3><strong>Comparing two image classifiers</strong><p>I worked on the baseline convolutional network and the fine-tuned ResNet50 model for our team’s chest X-ray classification project. Both models receive the same 224 × 224 image format.</p><p>Our local Flask API serves predictions to a TypeScript interface. I also helped build the evaluation dashboard so we could compare missed cases and false alarms. This was an academic prototype with no clinical validation.</p></article>
-<article id="football"><small>06 / Python · Feature selection</small><h3>Football match prediction</h3><strong>How much did 35 features buy us?</strong><p>Our team analysed 112,305 football matches to predict whether a game would have at least three goals. We held out 22,461 matches for testing.</p><p>With 15 features selected by mutual information, logistic regression trained 57.6% faster. Test accuracy moved from 56.91% to 56.94%. The smaller model saved training time while prediction remained difficult.</p></article>
-</div></section>
-<aside id="foodstash"><small>OPERATIONS RESEARCH</small><h3>FoodStash Foundation</h3><p>Our team used AnyLogic, Excel Solver and GIS mapping to model food rescue routes and warehouse operations in Vancouver.</p><a href="https://docs.google.com/presentation/d/1N_wGA2TzJdoaO5Guh5tpsfmFAGQw8hnxtu23C1qrVY8/mobilepresent?slide=id.g2c88f96aad4_3_42">View the team presentation ↗</a></aside></main>
-<footer><a href="mailto:psd16@sfu.ca">psd16@sfu.ca</a><a href="resume.html">Printable résumé</a><a href="#">Back to top ↑</a></footer>
-<script>const times=[[1.793,.899,.882,23.597,8.405,8.151,168.681,65.116,73.414,823.223,486.442,481.945,5078.084,507.612,608.240],[3.472,.298,.342,25.174,2.455,2.824,179.089,20.846,26.675,873.391,178.469,175.442,5011.830,198.204,223.247]];
-function chart(size,opt){
- const i=size*3, a=times[opt].slice(i,i+3);
- return a.map((v,j)=>'<div class="row"><span>'+['i-j-k','i-k-j','32 × 32 tiles'][j]+'</span><b>'+v.toFixed(3)+' ms</b></div><div class="bar" style="width:'+100*v/Math.max(...a)+'%"></div>').join('')
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Parmvir Singh Dhillon | New grad software developer</title>
+<meta name="description" content="Projects by Parmvir Singh Dhillon, a Computing Science new grad from Simon Fraser University: web apps, computer vision and machine learning.">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#faf9f5;color:#152e32;font:17px/1.6 system-ui,sans-serif}
+main,nav,footer{width:min(1100px,89%);margin:auto}
+nav,footer,.row{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}
+nav,footer{padding:24px 0;font-size:15px}
+nav{border-bottom:1px solid #c8d2ca}
+a{color:#00665c;text-underline-offset:4px;font-weight:600}
+a:hover{color:#a33e1b}
+header{padding:clamp(45px,7vw,88px) 0;display:grid;grid-template-columns:1fr 240px;gap:5%;align-items:center}
+header img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:120px 120px 5px 5px}
+h1,h2,h3,p{margin:0 0 16px}
+h1,h2{font:normal clamp(44px,6.4vw,84px)/1.03 Georgia,serif;letter-spacing:-.045em}
+h2{font-size:44px}
+h3{font-size:26px;line-height:1.2;letter-spacing:-.035em}
+header p{max-width:55ch;font-size:19px}
+small{display:block;margin-bottom:18px;color:#04655b;font:600 13px/1.5 monospace;letter-spacing:.04em}
+.cta{display:inline-block;margin:10px 16px 0 0;background:#12554d;padding:11px 20px;color:white;text-decoration:none;border-radius:6px}
+.cta:hover{background:#163436;color:white}
+#projects{border-top:1px solid #c8d2ca;padding:36px 0 20px;scroll-margin:12px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+article{background:white;border:1px solid #d8dfdb;border-radius:12px;padding:clamp(20px,3vw,36px);scroll-margin:24px}
+article:target{outline:3px solid #158475}
+article p{font-size:16px;color:#344e51}
+article strong{display:block;font-weight:600;margin-bottom:8px}
+article .links{display:flex;gap:20px;flex-wrap:wrap}
+figure{margin:20px 0;padding:16px;background:#eff5f1;border-radius:6px;font-size:14px}
+figcaption{margin-bottom:10px;font-weight:650}
+.bar{height:9px;background:#0c7568;min-width:2px;border-radius:2px;margin:4px 0 10px}
+.bar.before{background:#b95428}
+footer{border-top:1px solid #c8d2ca;margin-top:20px}
+@media(max-width:760px){
+  header,.grid{grid-template-columns:1fr}
+  header img{display:none}
+  nav,.row{gap:12px}
+  header p{font-size:17px}
+  h2{font-size:36px}
 }
-const size=document.querySelector('#size'),opt=document.querySelector('#opt');
-function update(){document.querySelector('#bars').innerHTML=chart(size.selectedIndex,opt.selectedIndex)}
-size.onchange=opt.onchange=update;update();</script></body></html>
+</style>
+</head>
+<body>
+<nav aria-label="Main">
+  <b>Parmvir Dhillon</b>
+  <div class="row"><a href="#projects">Projects</a><a href="resume.html">Résumé</a><a href="https://github.com/DhillonSfu">GitHub ↗</a></div>
+</nav>
+<main>
+<header>
+  <div>
+    <small>BRITISH COLUMBIA · CANADA</small>
+    <h1>Parmvir Singh<br>Dhillon</h1>
+    <p>I build web apps and machine learning projects. I'm finishing a BSc in Computing Science at Simon Fraser University in December 2026, with a mathematics minor, and I'm looking for a developer, data or ML role anywhere in Canada or remote.</p>
+    <a class="cta" href="mailto:psd16@sfu.ca">Get in touch</a><a href="resume.html">Read my résumé →</a>
+  </div>
+  <img src="images/parmvirphoto.jpg" alt="Parmvir Dhillon">
+</header>
+
+<section id="projects">
+<h2>Selected work</h2>
+<div class="grid">
+
+<article id="fitpalette">
+  <small>JavaScript · HTML · CSS · Node.js</small>
+  <h3>FitPalette</h3>
+  <strong>A web app that scores the colours in your outfit</strong>
+  <p>Upload a photo of an outfit and the app returns a colour harmony score, a warm-to-cool scale, a palette with copyable hex codes and styling suggestions.</p>
+  <p>I worked on front-end and UI design in a team of four, and built the results page. The Express backend calls Google Cloud Vision and Gemini.</p>
+  <div class="links"><a href="https://final-project-7-hills.onrender.com">Try the live demo ↗</a><a href="https://github.com/CMPT-276-SUMMER-2025/final-project-7-hills">View the code ↗</a></div>
+</article>
+
+<article id="neuroscan">
+  <small>Python · PyTorch · Streamlit · Flask</small>
+  <h3>NeuroScan</h3>
+  <strong>Finding hemorrhages in brain CT scans</strong>
+  <p>Our team of five trained models on the RSNA brain CT dataset to detect five types of hemorrhage. Moving from a baseline CNN to ResNet18 raised mean validation ROC-AUC from 0.831 to 0.897.</p>
+  <p>I worked on the web interface where a user uploads a scan and sees the prediction, and on parts of the backend behind it. This was a course project with no clinical validation.</p>
+</article>
+
+<article id="phishing">
+  <small>Python · scikit-learn</small>
+  <h3>Phishing detection</h3>
+  <strong>Can a filter tell phishing from writing style?</strong>
+  <p>Our first training set paired human writing with legitimate mail and AI writing with phishing. The filter learned the wrong lesson and flagged almost every legitimate email that AI had helped write.</p>
+  <figure>
+    <figcaption>False alarms on legitimate AI-written mail</figcaption>
+    Original training set · 99.5%<div class="bar before" style="width:99.5%"></div>
+    Balanced training set · 6.5%<div class="bar" style="width:6.5%"></div>
+  </figure>
+  <p>Ahmed Mohamad and I rebalanced the training data at the same size and measured errors by sender type as well as overall. Results are for logistic regression on the Greco benchmark.</p>
+</article>
+
+<article id="pneumonet">
+  <small>Keras · Flask · TypeScript</small>
+  <h3>PneumoNet</h3>
+  <strong>Chest X-ray classification, from model to browser</strong>
+  <p>In a team of four, I worked on two image classifiers, a CNN built from scratch and a fine-tuned ResNet50, trained on about 5,860 chest X-rays.</p>
+  <p>A Flask API serves the predictions to a TypeScript interface. I also helped build the dashboard that compares missed cases and false alarms. This was a course project with no clinical validation.</p>
+</article>
+
+<article id="football">
+  <small>Python · scikit-learn · Data mining</small>
+  <h3>Football match prediction</h3>
+  <strong>How much did 35 features buy us?</strong>
+  <p>Our team of three analysed 112,305 football matches to predict whether a game would have at least three goals. We held out 22,461 matches for testing.</p>
+  <p>With 15 features selected by mutual information, logistic regression trained 57.6% faster. Test accuracy moved from 56.91% to 56.94%, so the smaller model saved time at no cost.</p>
+</article>
+
+<article id="foodstash">
+  <small>R · AnyLogic · Excel Solver · GIS</small>
+  <h3>FoodStash routing</h3>
+  <strong>Shorter routes for a Vancouver food rescue</strong>
+  <p>Our team used real pickup data to plan better delivery routes, and found a combined saving of 48.8 km of driving a week.</p>
+  <p>We also simulated transport and warehouse operations over 100 trials to compare timing and trade-offs.</p>
+  <div class="links"><a href="https://docs.google.com/presentation/d/1N_wGA2TzJdoaO5Guh5tpsfmFAGQw8hnxtu23C1qrVY8/mobilepresent?slide=id.g2c88f96aad4_3_42">View the team presentation ↗</a></div>
+</article>
+
+<article id="matrix">
+  <small>C++ · GCC · Linux</small>
+  <h3>Matrix multiplication</h3>
+  <strong>Same arithmetic, different memory access</strong>
+  <p>I compared three ways of multiplying square matrices in C++: the textbook loop order, a reordered version and a blocked version. I timed them at sizes 128, 256 and 512, from -O0 to -O3, on my own laptop.</p>
+  <p>The reordered loop reads adjacent values in each row, which suits the CPU cache and lets the compiler vectorise it.</p>
+</article>
+
+<article id="quotes">
+  <small>Python · In progress</small>
+  <h3>QuoteDesk</h3>
+  <strong>When should a quote need a second look?</strong>
+  <p>I'm building a prototype that turns written supply requests into draft quotes. It separates the requested quantity, unit and part number so a reviewer can check each decision.</p>
+  <p>If a request asks for grade 5 bolts but gives a grade 8 part number, it should leave the product unselected and flag it.</p>
+</article>
+
+</div>
+</section>
+</main>
+<footer><a href="mailto:psd16@sfu.ca">psd16@sfu.ca</a><a href="resume.html">Printable résumé</a><a href="#">Back to top ↑</a></footer>
+</body>
+</html>
