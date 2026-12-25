@@ -1,23 +1,23 @@
 # Parmvir Singh Dhillon
 
-I studied Computing Science at Simon Fraser University in British Columbia. I’m looking for my first full-time role in software engineering or machine learning in Canada.
+**Software engineering & machine learning** · Simon Fraser University · British Columbia, Canada
 
-[Portfolio](https://dhillonsfu.github.io/DhillonSfu/) · [Email me](mailto:psd16@sfu.ca) · [FitPalette source](https://github.com/CMPT-276-SUMMER-2025/final-project-7-hills)
+I build web applications and measure how changes to data and code affect performance. I’m open to new grad roles across Canada.
 
-## Selected work
+[**Portfolio**](https://dhillonsfu.github.io/DhillonSfu/) · [Résumé](https://dhillonsfu.github.io/DhillonSfu/resume.html) · [Email](mailto:psd16@sfu.ca)
 
-### [FitPalette](https://github.com/CMPT-276-SUMMER-2025/final-project-7-hills) · Front-end development and UI design
+## Selected projects
 
-How well do the colours in an outfit work together? Our team built a web app that turns clothing photos into a colour palette, a harmony score and suggestions. I worked on the interface using HTML, CSS and JavaScript. The app connects to a Node.js and Express backend.
+| Project | What I worked on |
+| :--- | :--- |
+| [**FitPalette**](https://github.com/CMPT-276-SUMMER-2025/final-project-7-hills) | Front-end development and UI design for a team app that turns outfit photos into colour palettes and styling suggestions. [View project](https://dhillonsfu.github.io/DhillonSfu/#fitpalette) |
+| [**Phishing detection**](https://dhillonsfu.github.io/DhillonSfu/#phishing) | Our team found that balancing authorship and intent cut false alarms on legitimate AI-written emails from **99.5% to 6.5%** on the Greco benchmark. |
+| [**Matrix multiplication**](https://dhillonsfu.github.io/DhillonSfu/#matrix) | I benchmarked three C++ implementations. Changing loop order produced a **25.3× speedup** at 1024 × 1024 with GCC -O3. [Compare runtimes](https://dhillonsfu.github.io/DhillonSfu/#matrix) |
+| [**QuoteDesk**](https://dhillonsfu.github.io/DhillonSfu/#quotes) | I’m building a Python prototype that turns supply requests into draft quotes and flags conflicting product details for review. |
+| [**PneumoNet**](https://dhillonsfu.github.io/DhillonSfu/#pneumonet) | I worked on two chest X-ray classifiers and helped build a model comparison dashboard for our academic prototype. |
+| [**Football prediction**](https://dhillonsfu.github.io/DhillonSfu/#football) | Our team compared classifiers across 112,305 matches. Reducing the input from 35 features to 15 cut logistic regression training time by **57.6%** with similar accuracy. |
 
-### Football match prediction · Python and machine learning
+**Languages** · Python, C++, JavaScript, TypeScript, SQL  
+**Tools** · Git, Linux, Flask, Keras, PostgreSQL, Docker
 
-Our team studied whether pre-match data could predict which games would have at least three goals. We analysed 112,305 matches and compared classifiers. With 15 of 35 features, logistic regression cut training time by 58% while test accuracy held at about 57%.
-
-### Matrix multiplication · C++ and performance analysis
-
-I compared three ways to multiply matrices, changing the loop order and processing data in 32 × 32 blocks. I ran 180 timed trials across three matrix sizes and four compiler optimisation levels to study how memory access and compiler choices affect runtime.
-
-## Portfolio source
-
-This repository also hosts [my website](https://dhillonsfu.github.io/DhillonSfu/). Open [index.html](https://github.com/DhillonSfu/DhillonSfu/blob/main/index.html) in a browser to run it locally. The [styles](https://github.com/DhillonSfu/DhillonSfu/tree/main/css) and [scripts](https://github.com/DhillonSfu/DhillonSfu/tree/main/js) are organised separately.
+[Portfolio source](https://github.com/DhillonSfu/DhillonSfu/blob/main/index.html) · [Food rescue logistics project](https://dhillonsfu.github.io/DhillonSfu/#foodstash)
