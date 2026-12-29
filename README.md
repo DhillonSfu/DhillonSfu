@@ -12,9 +12,9 @@ BSc in Computing Science (expected December 2026), Artificial Intelligence conce
 | :--- | :--- | :--- |
 | **FitPalette** | AI-powered outfit analysis; Google Cloud Vision and Gemini integration; results-page development | [Team repository](https://github.com/CMPT-276-SUMMER-2025/final-project-7-hills) · [Live demo](https://final-project-7-hills.onrender.com) |
 | **PneumoNet** | Chest X-ray classification, CNN and ResNet50, Flask API, TypeScript UI; educational research | [Source, tests & evaluation](https://github.com/DhillonSfu/pneumonet) |
-| **NeuroScan AI** | Multi-label brain CT hemorrhage classification, PyTorch, ResNet18 and Streamlit | [Project case study](projects/neuroscan-ai.md) |
-| **Food Stash** | Route optimization and simulation; 48.8 km/week estimated route savings | [Project case study](projects/food-stash.md) |
-| **STARS** | Skin Tone Albedo Recovery System; image processing, CIE-Lab and ITA | [Project case study](projects/stars.md) |
+| **NeuroScan AI** | Multi-label brain CT hemorrhage classification, PyTorch, ResNet18 and Streamlit | [Project case study](https://github.com/DhillonSfu/neuroscan-ai) |
+| **Food Stash** | Route optimization and simulation; 48.8 km/week estimated route savings | [Project case study](https://github.com/DhillonSfu/food-stash-optimization) |
+| **STARS** | Skin Tone Albedo Recovery System; image processing, CIE-Lab and ITA | [Project case study](https://github.com/DhillonSfu/stars-skin-tone-albedo) |
 
 ## Additional engineering & research
 
