@@ -1,26 +1,36 @@
 # Parmvir Singh Dhillon
 
-**New grad software developer** · Computing Science, Simon Fraser University · British Columbia, Canada
+**Computing Science | Simon Fraser University | AI, software engineering & data science**
 
-I build web apps and machine learning projects in Python, JavaScript and TypeScript. I'm finishing my BSc in December 2026 with a mathematics minor, and I'm looking for a developer, data or ML role anywhere in Canada or remote.
+BSc in Computing Science (expected December 2026), Artificial Intelligence concentration and Mathematics minor. Based in Surrey, BC; open to junior software engineering, AI/ML and data roles across Canada.
 
-[**Portfolio**](https://dhillonsfu.github.io/DhillonSfu/) · [**Résumé**](https://dhillonsfu.github.io/DhillonSfu/resume.html) · [**Email**](mailto:psd16@sfu.ca)
+[Portfolio](https://dhillonsfu.github.io/DhillonSfu/) · [Résumé](https://dhillonsfu.github.io/DhillonSfu/resume.html) · [LinkedIn](https://www.linkedin.com/in/parmvir-dhillon1910/) · [Email](mailto:psd16@sfu.ca)
 
-## Selected projects
+## Résumé projects
 
-| Project | What I worked on |
+| Project | Focus | Evidence |
+| :--- | :--- | :--- |
+| **FitPalette** | AI-powered outfit analysis; Google Cloud Vision and Gemini integration; results-page development | [Team repository](https://github.com/CMPT-276-SUMMER-2025/final-project-7-hills) · [Live demo](https://final-project-7-hills.onrender.com) |
+| **PneumoNet** | Chest X-ray classification, CNN and ResNet50, Flask API, TypeScript UI; educational research | [Source, tests & evaluation](https://github.com/DhillonSfu/pneumonet) |
+| **NeuroScan AI** | Multi-label brain CT hemorrhage classification, PyTorch, ResNet18 and Streamlit | [Project case study](projects/neuroscan-ai.md) |
+| **Food Stash** | Route optimization and simulation; 48.8 km/week estimated route savings | [Project case study](projects/food-stash.md) |
+| **STARS** | Skin Tone Albedo Recovery System; image processing, CIE-Lab and ITA | [Project case study](projects/stars.md) |
+
+## Additional engineering & research
+
+| Project | What it demonstrates |
 | :--- | :--- |
-| **FitPalette**<br>[Live demo](https://final-project-7-hills.onrender.com) · [Code](https://github.com/CMPT-276-SUMMER-2025/final-project-7-hills) | Built the results page for a team web app that scores the colours in an outfit photo. JavaScript, HTML and CSS on a Node.js and Express backend. |
-| [**NeuroScan**](https://dhillonsfu.github.io/DhillonSfu/#neuroscan) | Worked on the web interface for a brain CT classifier. Our team raised mean validation ROC-AUC from **0.831 to 0.897** by moving from a baseline CNN to ResNet18. |
-| **LLM phishing detection**<br>[Results](https://dhillonsfu.github.io/llm-phishing-detection/) · [Code](https://github.com/DhillonSfu/llm-phishing-detection) | Researched with a partner whether phishing filters learn who wrote an email instead of its intent. Balancing the training data cut false alarms on legitimate AI-written email from **99.5% to 6.5%**. |
-| **PneumoNet**<br>[Code](https://github.com/DhillonSfu/pneumonet) | Trained a CNN and a fine-tuned ResNet50 to classify chest X-rays in a team of four, then rebuilt the app with tests and CI. On 624 test images the simple CNN (**89.6%**) matched ResNet50 (**89.4%**). |
-| [**Football prediction**](https://dhillonsfu.github.io/DhillonSfu/#football) | Compared classifiers on 112,305 matches with a team of three. Using 15 of 35 features cut training time by **57.6%** with almost no change in accuracy. |
+| [LLM phishing detection](https://github.com/DhillonSfu/llm-phishing-detection) | Evaluating authorship shortcuts and generalization; balanced training reduced false alarms on legitimate AI-written email from 99.5% to 6.5% in the reported experiment. |
+| [Football goals prediction](https://github.com/DhillonSfu/football-goals-prediction) | Statistical learning on 112,305 matches; mutual-information feature selection and model comparison. |
+| [Matrix multiplication](https://dhillonsfu.github.io/DhillonSfu/#matrix) | C++ performance benchmarking, memory locality and compiler optimization. |
+| [QuoteDesk](https://dhillonsfu.github.io/DhillonSfu/#quotes) | In-progress AI-assisted draft quotation workflow with human review. |
 
-[See all projects](https://dhillonsfu.github.io/DhillonSfu/#projects)
+## Technical skills
 
-## Skills
+- **Languages:** Python, C++, Java, JavaScript, TypeScript, SQL, Go, Haskell, Racket, Prolog
+- **AI & data:** PyTorch, TensorFlow/Keras, scikit-learn, pandas, NumPy, OpenCV, scikit-image; model evaluation
+- **Web & APIs:** Flask, Node.js, Vite, Streamlit, HTML/CSS, REST APIs, Google Cloud Vision, Gemini
+- **Tools:** PostgreSQL, Git/GitHub, Docker, GitHub Actions, Linux, Jupyter, R, AnyLogic
+- **Agentic AI interests:** tool/function calling, retrieval-augmented generation, multi-step workflows, human-in-the-loop systems
 
-**Languages:** Python, JavaScript, TypeScript, C++, Java, SQL, HTML/CSS  
-**Web:** Flask, Node.js, REST APIs, Vite, PostgreSQL  
-**Data and ML:** PyTorch, TensorFlow/Keras, scikit-learn, pandas, NumPy, OpenCV  
-**Tools:** Git, GitHub Actions, Docker, Linux
+*Team contributions are identified in each project. Case studies are documentation, not substitutes for unavailable original source code. Medical imaging projects are educational and not clinically validated.*
